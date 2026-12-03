@@ -1,12 +1,14 @@
 {
-    "last_update": "2026-12-03 17:58:51",
+    "last_update": "2026-12-03 18:16:03",
     "ac_power": 0.0,
     "month_name": "DECEMBER",
     "current_year": 2026,
     "carbon": 12703,
     "alberi": 17371,
     "t_evita": 10701,
-    "total_dayenergy": 10889.600000000239,
+    "total_dayenergy": [
+        "10911.600000000239"
+    ],
     "life_energy": 26751926,
     "acEnergy_hour_day": [
         "6",
@@ -18,7 +20,8 @@
         "12",
         "13",
         "14",
-        "15"
+        "15",
+        "16"
     ],
     "acEnergy_hour": [
         "6",
@@ -30,7 +33,8 @@
         "1881.700000000099",
         "1125.3999999998487",
         "348.30000000004657",
-        "21.000000000203727"
+        "21.000000000203727",
+        "22"
     ],
     "all_years_list": [
         "2023",
@@ -52,7 +56,7 @@
     "all_daymonth_data": [
         "8530.099999999831",
         "10147.199999999983",
-        "10877"
+        "10911.600000000239"
     ],
     "all_monthyear_list": [
         "September",
@@ -138,17 +142,17 @@
         "172048.40000000005",
         "14799.800000000949"
     ],
-    "temperature_2m": "4.0 \u00b0C",
-    "relative_humidity_2m": "92 %",
-    "apparent_temperature": "2.1 \u00b0C",
+    "temperature_2m": "3.6 \u00b0C",
+    "relative_humidity_2m": "94 %",
+    "apparent_temperature": "1.7 \u00b0C",
     "is_day": 0,
-    "weather_exp": "Clear",
+    "weather_exp": "Foggy",
     "precipitation": "0.0 mm",
     "rain": "0.0 mm",
     "showers": "0.0 mm",
     "snowfall": "0.0 cm",
-    "weather_code": "http://openweathermap.org/img/wn/01n@2x.png",
-    "cloud_cover": "0 %",
+    "weather_code": "http://openweathermap.org/img/wn/50n@2x.png",
+    "cloud_cover": "14 %",
     "pressure_msl": "1034.4 hPa",
     "surface_pressure": "1016.5 hPa",
     "wind_speed_10m": "1.8 km/h",
