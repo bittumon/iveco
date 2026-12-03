@@ -1,12 +1,14 @@
 {
-    "last_update": "2026-12-03 13:28:50",
-    "ac_power": 658.0,
+    "last_update": "2026-12-03 13:46:03",
+    "ac_power": 1907.75,
     "month_name": "DECEMBER",
     "current_year": 2026,
     "carbon": 12702,
     "alberi": 17370,
     "t_evita": 10700,
-    "total_dayenergy": 6442.20000000007,
+    "total_dayenergy": [
+        "6070.7000000002445"
+    ],
     "life_energy": 26750111,
     "acEnergy_hour_day": [
         "6",
@@ -14,7 +16,8 @@
         "8",
         "9",
         "10",
-        "11"
+        "11",
+        "12"
     ],
     "acEnergy_hour": [
         "6",
@@ -22,7 +25,8 @@
         "1130.6000000001513",
         "1759.8999999999069",
         "2084.9000000000815",
-        "1081.4999999999127"
+        "2152.4999999998836",
+        "519.799999999901"
     ],
     "all_years_list": [
         "2023",
@@ -130,9 +134,9 @@
         "172048.40000000005",
         "12984.900000000955"
     ],
-    "temperature_2m": "6.9 \u00b0C",
-    "relative_humidity_2m": "74 %",
-    "apparent_temperature": "4.7 \u00b0C",
+    "temperature_2m": "7.1 \u00b0C",
+    "relative_humidity_2m": "76 %",
+    "apparent_temperature": "5.1 \u00b0C",
     "is_day": 1,
     "weather_exp": "Sunny",
     "precipitation": "0.0 mm",
@@ -141,8 +145,8 @@
     "snowfall": "0.0 cm",
     "weather_code": "http://openweathermap.org/img/wn/01d@2x.png",
     "cloud_cover": "0 %",
-    "pressure_msl": "1033.5 hPa",
-    "surface_pressure": "1015.8 hPa",
-    "wind_speed_10m": "3.4 km/h",
-    "wind_direction_10m": "252 \u00b0"
+    "pressure_msl": "1033.3 hPa",
+    "surface_pressure": "1015.6 hPa",
+    "wind_speed_10m": "3.1 km/h",
+    "wind_direction_10m": "234 \u00b0"
 }
