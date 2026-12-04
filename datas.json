@@ -1,12 +1,14 @@
 {
-    "last_update": "2026-12-04 00:58:51",
+    "last_update": "2026-12-04 01:16:02",
     "ac_power": 0.0,
     "month_name": "DECEMBER",
     "current_year": 2026,
     "carbon": 12703,
     "alberi": 17371,
     "t_evita": 10701,
-    "total_dayenergy": 0.0,
+    "total_dayenergy": [
+        "None"
+    ],
     "life_energy": 26751948,
     "acEnergy_hour_day": [
         "0",
@@ -31,12 +33,14 @@
     "all_daymonth_list": [
         "01",
         "02",
-        "03"
+        "03",
+        "04"
     ],
     "all_daymonth_data": [
         "8530.099999999831",
         "10147.199999999983",
-        "10911.600000000239"
+        "10911.600000000239",
+        "None"
     ],
     "all_monthyear_list": [
         "September",
@@ -122,9 +126,9 @@
         "172048.40000000005",
         "14821.800000000949"
     ],
-    "temperature_2m": "0.4 \u00b0C",
+    "temperature_2m": "0.3 \u00b0C",
     "relative_humidity_2m": "83 %",
-    "apparent_temperature": "-2.8 \u00b0C",
+    "apparent_temperature": "-2.9 \u00b0C",
     "is_day": 0,
     "weather_exp": "Clear",
     "precipitation": "0.0 mm",
