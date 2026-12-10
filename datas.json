@@ -1,12 +1,14 @@
 {
-    "last_update": "2026-12-10 03:18:51",
+    "last_update": "2026-12-10 03:31:02",
     "ac_power": 0.0,
     "month_name": "DECEMBER",
     "current_year": 2026,
     "carbon": 12716,
     "alberi": 17390,
     "t_evita": 10712,
-    "total_dayenergy": 0.0,
+    "total_dayenergy": [
+        "0"
+    ],
     "life_energy": 26780464,
     "acEnergy_hour_day": [
         "0",
@@ -136,9 +138,9 @@
         "172048.40000000005",
         "43337.60000000123"
     ],
-    "temperature_2m": "2.5 \u00b0C",
-    "relative_humidity_2m": "85 %",
-    "apparent_temperature": "-0.2 \u00b0C",
+    "temperature_2m": "1.8 \u00b0C",
+    "relative_humidity_2m": "88 %",
+    "apparent_temperature": "-1.0 \u00b0C",
     "is_day": 0,
     "weather_exp": "Mainly Clear",
     "precipitation": "0.0 mm",
@@ -147,8 +149,8 @@
     "snowfall": "0.0 cm",
     "weather_code": "http://openweathermap.org/img/wn/01n@2x.png",
     "cloud_cover": "0 %",
-    "pressure_msl": "1016.7 hPa",
-    "surface_pressure": "999.0 hPa",
+    "pressure_msl": "1016.9 hPa",
+    "surface_pressure": "999.1 hPa",
     "wind_speed_10m": "4.1 km/h",
-    "wind_direction_10m": "128 \u00b0"
+    "wind_direction_10m": "142 \u00b0"
 }
