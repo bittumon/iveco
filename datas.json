@@ -1,12 +1,14 @@
 {
-    "last_update": "2026-12-22 00:48:50",
+    "last_update": "2026-12-22 01:01:02",
     "ac_power": 0.0,
     "month_name": "DECEMBER",
     "current_year": 2026,
     "carbon": 12732,
     "alberi": 17411,
     "t_evita": 10725,
-    "total_dayenergy": 0.0,
+    "total_dayenergy": [
+        "None"
+    ],
     "life_energy": 26813472,
     "acEnergy_hour_day": [
         "0",
@@ -49,7 +51,8 @@
         "18",
         "19",
         "20",
-        "21"
+        "21",
+        "22"
     ],
     "all_daymonth_data": [
         "8530.099999999831",
@@ -72,7 +75,8 @@
         "654.5000000000291",
         "1992.5999999999767",
         "568.1999999998952",
-        "3905.200000000128"
+        "3905.200000000128",
+        "None"
     ],
     "all_monthyear_list": [
         "September",
